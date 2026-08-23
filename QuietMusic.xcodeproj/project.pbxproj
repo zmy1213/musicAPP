@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* QuietMusicApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* QuietMusicApp.swift */; };
+		100000000000000000000002 /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* Track.swift */; };
+		100000000000000000000003 /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* Storage.swift */; };
+		100000000000000000000004 /* LyricsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* LyricsParser.swift */; };
+		100000000000000000000005 /* MusicLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* MusicLibrary.swift */; };
+		100000000000000000000006 /* PlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* PlayerController.swift */; };
+		100000000000000000000007 /* AudioExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* AudioExtractor.swift */; };
+		100000000000000000000008 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* RootView.swift */; };
+		100000000000000000000009 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* LibraryView.swift */; };
+		10000000000000000000000A /* TrackRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000A /* TrackRow.swift */; };
+		10000000000000000000000B /* ArtworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000B /* ArtworkView.swift */; };
+		10000000000000000000000C /* MiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000C /* MiniPlayer.swift */; };
+		10000000000000000000000D /* NowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000D /* NowPlayingView.swift */; };
+		10000000000000000000000E /* LyricsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000E /* LyricsView.swift */; };
+		10000000000000000000000F /* MVLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000F /* MVLibraryView.swift */; };
+		100000000000000000000010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000010 /* SettingsView.swift */; };
+		100000000000000000000011 /* EqualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000011 /* EqualizerView.swift */; };
+		100000000000000000000012 /* ToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000012 /* ToastView.swift */; };
+		100000000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000015 /* Assets.xcassets */; };
+		100000000000000000000014 /* Playlist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000016 /* Playlist.swift */; };
+		100000000000000000000015 /* TrackActionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000017 /* TrackActionsView.swift */; };
+		100000000000000000000016 /* PlaylistsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* PlaylistsView.swift */; };
+		100000000000000000000017 /* ListeningStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000019 /* ListeningStatsView.swift */; };
+		100000000000000000000018 /* MediaFolderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000020 /* MediaFolderView.swift */; };
+		100000000000000000000019 /* MusicTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000021 /* MusicTheme.swift */; };
+		10000000000000000000001A /* DesktopMusicShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000022 /* DesktopMusicShell.swift */; };
+		10000000000000000000001B /* VideoGrabber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000023 /* VideoGrabber.swift */; };
+		10000000000000000000001C /* VideoGrabberView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000024 /* VideoGrabberView.swift */; };
+		10000000000000000000001D /* BilibiliSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000025 /* BilibiliSession.swift */; };
+		10000000000000000000001E /* LibraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000026 /* LibraryModels.swift */; };
+		10000000000000000000001F /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000027 /* AppSettings.swift */; };
+		100000000000000000000020 /* MediaInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000028 /* MediaInspector.swift */; };
+		100000000000000000000021 /* SubtitleParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000029 /* SubtitleParser.swift */; };
+		100000000000000000000022 /* LibraryManagementViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002A /* LibraryManagementViews.swift */; };
+		100000000000000000000023 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002B /* DownloadManager.swift */; };
+		100000000000000000000024 /* DownloadTasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002C /* DownloadTasksView.swift */; };
+		100000000000000000000025 /* LocalLyricsGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002D /* LocalLyricsGenerator.swift */; };
+		100000000000000000000026 /* ../ThirdParty/sherpa-onnx.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002E /* ../ThirdParty/sherpa-onnx.xcframework */; platformFilter = ios; };
+		100000000000000000000029 /* ../ThirdParty/onnxruntime.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000032 /* ../ThirdParty/onnxruntime.xcframework */; platformFilter = ios; };
+		100000000000000000000027 /* SherpaOnnxLocal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002F /* SherpaOnnxLocal.swift */; };
+		100000000000000000000028 /* NearbySyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000033 /* NearbySyncService.swift */; };
+		10000000000000000000002A /* NearbySyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000034 /* NearbySyncView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000001 /* QuietMusicApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuietMusicApp.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* LyricsParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsParser.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* MusicLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicLibrary.swift; sourceTree = "<group>"; };
+		200000000000000000000006 /* PlayerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerController.swift; sourceTree = "<group>"; };
+		200000000000000000000007 /* AudioExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioExtractor.swift; sourceTree = "<group>"; };
+		200000000000000000000008 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		200000000000000000000009 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		20000000000000000000000A /* TrackRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackRow.swift; sourceTree = "<group>"; };
+		20000000000000000000000B /* ArtworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkView.swift; sourceTree = "<group>"; };
+		20000000000000000000000C /* MiniPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniPlayer.swift; sourceTree = "<group>"; };
+		20000000000000000000000D /* NowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingView.swift; sourceTree = "<group>"; };
+		20000000000000000000000E /* LyricsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsView.swift; sourceTree = "<group>"; };
+		20000000000000000000000F /* MVLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MVLibraryView.swift; sourceTree = "<group>"; };
+		200000000000000000000010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		200000000000000000000011 /* EqualizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EqualizerView.swift; sourceTree = "<group>"; };
+		200000000000000000000012 /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
+		200000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		200000000000000000000014 /* QuietMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuietMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		200000000000000000000016 /* Playlist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Playlist.swift; sourceTree = "<group>"; };
+		200000000000000000000017 /* TrackActionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackActionsView.swift; sourceTree = "<group>"; };
+		200000000000000000000018 /* PlaylistsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistsView.swift; sourceTree = "<group>"; };
+		200000000000000000000019 /* ListeningStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningStatsView.swift; sourceTree = "<group>"; };
+		200000000000000000000020 /* MediaFolderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaFolderView.swift; sourceTree = "<group>"; };
+		200000000000000000000021 /* MusicTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicTheme.swift; sourceTree = "<group>"; };
+		200000000000000000000022 /* DesktopMusicShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopMusicShell.swift; sourceTree = "<group>"; };
+		200000000000000000000023 /* VideoGrabber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoGrabber.swift; sourceTree = "<group>"; };
+		200000000000000000000024 /* VideoGrabberView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoGrabberView.swift; sourceTree = "<group>"; };
+		200000000000000000000025 /* BilibiliSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BilibiliSession.swift; sourceTree = "<group>"; };
+		200000000000000000000026 /* LibraryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryModels.swift; sourceTree = "<group>"; };
+		200000000000000000000027 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		200000000000000000000028 /* MediaInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaInspector.swift; sourceTree = "<group>"; };
+		200000000000000000000029 /* SubtitleParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleParser.swift; sourceTree = "<group>"; };
+		20000000000000000000002A /* LibraryManagementViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryManagementViews.swift; sourceTree = "<group>"; };
+		20000000000000000000002B /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		20000000000000000000002C /* DownloadTasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadTasksView.swift; sourceTree = "<group>"; };
+		20000000000000000000002D /* LocalLyricsGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalLyricsGenerator.swift; sourceTree = "<group>"; };
+		20000000000000000000002E /* ../ThirdParty/sherpa-onnx.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = "../ThirdParty/sherpa-onnx.xcframework"; sourceTree = "<group>"; };
+		20000000000000000000002F /* SherpaOnnxLocal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SherpaOnnxLocal.swift; sourceTree = "<group>"; };
+		200000000000000000000032 /* ../ThirdParty/onnxruntime.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = "../ThirdParty/onnxruntime.xcframework"; sourceTree = "<group>"; };
+		200000000000000000000033 /* NearbySyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbySyncService.swift; sourceTree = "<group>"; };
+		200000000000000000000034 /* NearbySyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbySyncView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		300000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000026 /* ../ThirdParty/sherpa-onnx.xcframework in Frameworks */,
+				100000000000000000000029 /* ../ThirdParty/onnxruntime.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		400000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				400000000000000000000002 /* QuietMusic */,
+				400000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		400000000000000000000002 /* QuietMusic */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000001 /* QuietMusicApp.swift */,
+				400000000000000000000003 /* Models */,
+				400000000000000000000004 /* Services */,
+				400000000000000000000005 /* Views */,
+				200000000000000000000015 /* Assets.xcassets */,
+				200000000000000000000013 /* Info.plist */,
+			);
+			path = QuietMusic;
+			sourceTree = "<group>";
+		};
+		400000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000002 /* Track.swift */,
+				200000000000000000000016 /* Playlist.swift */,
+				200000000000000000000026 /* LibraryModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		400000000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000003 /* Storage.swift */,
+				200000000000000000000004 /* LyricsParser.swift */,
+				200000000000000000000005 /* MusicLibrary.swift */,
+				200000000000000000000006 /* PlayerController.swift */,
+				200000000000000000000007 /* AudioExtractor.swift */,
+				200000000000000000000023 /* VideoGrabber.swift */,
+				200000000000000000000025 /* BilibiliSession.swift */,
+				200000000000000000000027 /* AppSettings.swift */,
+				200000000000000000000028 /* MediaInspector.swift */,
+				200000000000000000000029 /* SubtitleParser.swift */,
+				20000000000000000000002B /* DownloadManager.swift */,
+				20000000000000000000002D /* LocalLyricsGenerator.swift */,
+				20000000000000000000002E /* ../ThirdParty/sherpa-onnx.xcframework */,
+				200000000000000000000032 /* ../ThirdParty/onnxruntime.xcframework */,
+				20000000000000000000002F /* SherpaOnnxLocal.swift */,
+				200000000000000000000033 /* NearbySyncService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		400000000000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000008 /* RootView.swift */,
+				200000000000000000000009 /* LibraryView.swift */,
+				20000000000000000000000A /* TrackRow.swift */,
+				20000000000000000000000B /* ArtworkView.swift */,
+				20000000000000000000000C /* MiniPlayer.swift */,
+				20000000000000000000000D /* NowPlayingView.swift */,
+				20000000000000000000000E /* LyricsView.swift */,
+				20000000000000000000000F /* MVLibraryView.swift */,
+				200000000000000000000010 /* SettingsView.swift */,
+				200000000000000000000011 /* EqualizerView.swift */,
+				200000000000000000000012 /* ToastView.swift */,
+				200000000000000000000017 /* TrackActionsView.swift */,
+				200000000000000000000018 /* PlaylistsView.swift */,
+				200000000000000000000019 /* ListeningStatsView.swift */,
+				200000000000000000000020 /* MediaFolderView.swift */,
+				200000000000000000000021 /* MusicTheme.swift */,
+				200000000000000000000022 /* DesktopMusicShell.swift */,
+				200000000000000000000024 /* VideoGrabberView.swift */,
+				20000000000000000000002A /* LibraryManagementViews.swift */,
+				20000000000000000000002C /* DownloadTasksView.swift */,
+				200000000000000000000034 /* NearbySyncView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		400000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000014 /* QuietMusic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000000000000000000001 /* QuietMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 800000000000000000000002 /* Build configuration list for PBXNativeTarget "QuietMusic" */;
+			buildPhases = (
+				300000000000000000000002 /* Sources */,
+				300000000000000000000001 /* Frameworks */,
+				300000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuietMusic;
+			productName = QuietMusic;
+			productReference = 200000000000000000000014 /* QuietMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		600000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					500000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 800000000000000000000001 /* Build configuration list for PBXProject "QuietMusic" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 400000000000000000000001;
+			productRefGroup = 400000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				500000000000000000000001 /* QuietMusic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		300000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000013 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		300000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* QuietMusicApp.swift in Sources */,
+				100000000000000000000002 /* Track.swift in Sources */,
+				100000000000000000000003 /* Storage.swift in Sources */,
+				100000000000000000000004 /* LyricsParser.swift in Sources */,
+				100000000000000000000005 /* MusicLibrary.swift in Sources */,
+				100000000000000000000006 /* PlayerController.swift in Sources */,
+				100000000000000000000007 /* AudioExtractor.swift in Sources */,
+				100000000000000000000008 /* RootView.swift in Sources */,
+				100000000000000000000009 /* LibraryView.swift in Sources */,
+				10000000000000000000000A /* TrackRow.swift in Sources */,
+				10000000000000000000000B /* ArtworkView.swift in Sources */,
+				10000000000000000000000C /* MiniPlayer.swift in Sources */,
+				10000000000000000000000D /* NowPlayingView.swift in Sources */,
+				10000000000000000000000E /* LyricsView.swift in Sources */,
+				10000000000000000000000F /* MVLibraryView.swift in Sources */,
+				100000000000000000000010 /* SettingsView.swift in Sources */,
+				100000000000000000000011 /* EqualizerView.swift in Sources */,
+				100000000000000000000012 /* ToastView.swift in Sources */,
+				100000000000000000000014 /* Playlist.swift in Sources */,
+				100000000000000000000015 /* TrackActionsView.swift in Sources */,
+				100000000000000000000016 /* PlaylistsView.swift in Sources */,
+				100000000000000000000017 /* ListeningStatsView.swift in Sources */,
+				100000000000000000000018 /* MediaFolderView.swift in Sources */,
+				100000000000000000000019 /* MusicTheme.swift in Sources */,
+				10000000000000000000001A /* DesktopMusicShell.swift in Sources */,
+				10000000000000000000001B /* VideoGrabber.swift in Sources */,
+				10000000000000000000001C /* VideoGrabberView.swift in Sources */,
+				10000000000000000000001D /* BilibiliSession.swift in Sources */,
+				10000000000000000000001E /* LibraryModels.swift in Sources */,
+				10000000000000000000001F /* AppSettings.swift in Sources */,
+				100000000000000000000020 /* MediaInspector.swift in Sources */,
+				100000000000000000000021 /* SubtitleParser.swift in Sources */,
+				100000000000000000000022 /* LibraryManagementViews.swift in Sources */,
+				100000000000000000000023 /* DownloadManager.swift in Sources */,
+				100000000000000000000024 /* DownloadTasksView.swift in Sources */,
+				100000000000000000000025 /* LocalLyricsGenerator.swift in Sources */,
+				100000000000000000000027 /* SherpaOnnxLocal.swift in Sources */,
+				100000000000000000000028 /* NearbySyncService.swift in Sources */,
+				10000000000000000000002A /* NearbySyncView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		700000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9KND7QQQHY;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+				);
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		700000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9KND7QQQHY;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+				);
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		700000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 22;
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuietMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 2.1.0;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/QuietMusic/ThirdParty",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.QuietMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		700000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 22;
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuietMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 2.1.0;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/QuietMusic/ThirdParty",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.QuietMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		800000000000000000000001 /* Build configuration list for PBXProject "QuietMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000001 /* Debug */,
+				700000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		800000000000000000000002 /* Build configuration list for PBXNativeTarget "QuietMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000003 /* Debug */,
+				700000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 600000000000000000000001 /* Project object */;
+}

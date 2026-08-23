@@ -1,0 +1,23 @@
+# Xcode and local build output
+.build/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# macOS and Finder metadata
+.DS_Store
+
+# Local model files and app data
+*.onnx
+*.lrc
+*.mp3
+*.m4a
+*.mp4
+*.mov
+
+# Stale platform-specific binaries not referenced by the iOS target
+QuietMusic/ThirdParty/onnxruntime-macos.framework/
+QuietMusic/ThirdParty/sherpa-onnx-macos.xcframework/
+QuietMusic/ThirdParty/sherpa-onnx-macos.xcframework.incomplete-backup/
+QuietMusic/ThirdParty/sherpa-onnx-catalyst.xcframework/
